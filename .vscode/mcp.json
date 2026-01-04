@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "mcp-dotnet": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "Mcp.Server/Mcp.Server.csproj"
+      ]
+    }
+  }
+}
